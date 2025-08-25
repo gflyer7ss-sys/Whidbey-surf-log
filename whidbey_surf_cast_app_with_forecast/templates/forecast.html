@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>7-Day Forecast</title>
+</head>
+<body>
+    <h1>7-Day Surf Forecast</h1>
+    <ul>
+    {% for f in forecast %}
+        <li>{{ f.day }} - Swell: {{ f.swell }}, Wind: {{ f.wind }}, Tide: {{ f.tide }}</li>
+    {% endfor %}
+    </ul>
+    <p><a href="/">Back Home</a></p>
+</body>
+</html>
